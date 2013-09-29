@@ -37,4 +37,4 @@
 
 Если вы получили сообщение `INFO HTTP: Server started.`, то прокси готов к работе!
 
-См. далее: Использование AceProxy
+См. далее: [Использование AceProxy](https://github.com/ValdikSS/aceproxy/wiki/Использование)

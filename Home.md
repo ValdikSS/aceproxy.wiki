@@ -6,5 +6,7 @@
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Использование">Использование</a>
 ### In English
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Installation-and-configuration-(Linux)">Installation and configuration (Linux)</a>
+
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Installation-and-configuration-(Windows)">Installation and configuration (Windows)</a>
+
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Using-proxy">Using proxy</a>

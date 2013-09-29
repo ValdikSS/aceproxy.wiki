@@ -1,5 +1,5 @@
 ### Installation
-This article assumes you have installed Ace Stream.
+This article assumes you have Ace Stream installed.
 
 [Python 2](http://www.python.org/), [gevent](http://www.gevent.org/) are **required** dependencies and VLC is an **optional** (yet highly recommended) dependency. We use VLC only **for streaming purposes**, it is not required to watch streams using only VLC. You will head 2 issues without VLC: Ace Stream sends video data unevenly and most video players (like that in Smart TVs) may buffer it a lot or even drop connection, and the second issue is multiplexing. You can't watch one stream with 2 cients simultaneously without VLC. So it is highly recommended to use VLC. To work with GitHub you need [Git](http://git-scm.com/), or you can just download ZIP archive with "Download ZIP" button.
 

@@ -1,4 +1,3 @@
-### Установка
 ### Installation
 This article assumes you have installed Ace Stream.
 

@@ -1,4 +1,6 @@
 ### На русском
-[Установка и настройка (Linux)](https://github.com/ValdikSS/aceproxy/wiki/Установка-и-настройка-(Linux))
-[Установка и настройка (Windows)](https://github.com/ValdikSS/aceproxy/wiki/Установка-и-настройка-(Windows))
-[Использование](https://github.com/ValdikSS/aceproxy/wiki/Использование)
+<a href="https://github.com/ValdikSS/aceproxy/wiki/Установка-и-настройка-(Linux)">Установка и настройка (Linux)</a>
+
+<a href="https://github.com/ValdikSS/aceproxy/wiki/Установка-и-настройка-(Windows)">Установка и настройка (Windows)</a>
+
+<a href="https://github.com/ValdikSS/aceproxy/wiki/Использование">Использование</a>

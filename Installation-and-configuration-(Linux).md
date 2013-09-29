@@ -5,7 +5,7 @@ This article assumes you have Ace Stream installed.
 
 Install these packages from your repository:
 
-**Debian и Ubuntu**:
+**Debian and Ubuntu**:
 
 Without VLC: `sudo apt-get install python-gevent git`, With VLC: `sudo apt-get install python-gevent git vlc`
 

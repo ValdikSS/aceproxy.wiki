@@ -31,7 +31,7 @@
 
 Запускать VLC рекомендуется следующей командой:
 
-`vlc -I telnet --clock-jitter=0 --network-caching 500 --sout-mux-caching 500 --telnet-password admin`
+`vlc -I telnet --clock-jitter 0 --network-caching 500 --sout-mux-caching 500 --telnet-password admin`
 
 Прокси запускается такой командой:
 

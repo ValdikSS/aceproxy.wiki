@@ -41,4 +41,4 @@ Then run proxy:
 
 If you see `INFO HTTP: Server started.`, everything is working fine!
 
-Read next: Using AceProxy
+Read next: [Using AceProxy](https://github.com/ValdikSS/aceproxy/wiki/Using-proxy)

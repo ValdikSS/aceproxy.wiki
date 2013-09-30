@@ -7,7 +7,7 @@ Install these packages from your repository:
 
 **Download and install**:
 
-[Python 2](http://python.org/download/), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) and [VLC](http://www.videolan.org/vlc/download-windows.html)(optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
+[Python 2](http://python.org/download/), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) and [VLC](http://www.videolan.org/vlc/download-windows.html) (optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
 
 Now clone AceProxy repository:
 

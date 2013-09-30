@@ -8,7 +8,7 @@ Syntax:
 
 Example:
 
-`http://127.0.0.1/pid/1234567890123456789012345678901234567890`.
+`http://127.0.0.1:8000/pid/1234567890123456789012345678901234567890`.
 ### Torrent and Acelive
 Syntax:
 
@@ -18,6 +18,6 @@ Everything except URLENCODED_URL is optional. FILE_INDEXES count begins with 0.
 
 Example:
 
-`http://127.0.0.1/torrent/http%3A%2F%2Fwww.nyaa.se%2F%3Fpage%3Ddownload%26tid%3D477288/5
+`http://127.0.0.1:8000/torrent/http%3A%2F%2Fwww.nyaa.se%2F%3Fpage%3Ddownload%26tid%3D477288/5`
 
 Would run file №6 from http://www.nyaa.se/?page=download&tid=477288

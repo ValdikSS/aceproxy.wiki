@@ -1,13 +1,13 @@
 ### Installation
 This article assumes you have Ace Stream installed.
 
-[Python 2](http://www.python.org/) (32-bit version), [gevent](http://www.gevent.org/) are **required** dependencies and VLC is an **optional** (yet highly recommended) dependency. We use VLC only **for streaming purposes**, it is not required to watch streams using VLC only. You will head 2 issues without VLC: Ace Stream sends video data unevenly and most video players (like that in Smart TVs) may buffer it a lot or even drop connection, and the second issue is multiplexing. You can't watch one stream with 2 cients simultaneously without VLC. So it is highly recommended to use VLC. To work with GitHub you need [Git](http://git-scm.com/), or you can just download ZIP archive with "Download ZIP" button.
+[Python 2](http://www.python.org/), [gevent](http://www.gevent.org/) are **required** dependencies and VLC is an **optional** (yet highly recommended) dependency. We use VLC only **for streaming purposes**, it is not required to watch streams using VLC only. You will head 2 issues without VLC: Ace Stream sends video data unevenly and most video players (like that in Smart TVs) may buffer it a lot or even drop connection, and the second issue is multiplexing. You can't watch one stream with 2 cients simultaneously without VLC. So it is highly recommended to use VLC. To work with GitHub you need [Git](http://git-scm.com/), or you can just download ZIP archive with "Download ZIP" button.
 
 Install these packages from your repository:
 
 **Download and install**:
 
-[Python 2](http://python.org/download/), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) and [VLC](http://www.videolan.org/vlc/download-windows.html) (optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
+[Python 2](http://python.org/download/) (32-bit version), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) and [VLC](http://www.videolan.org/vlc/download-windows.html) (optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
 
 Now clone AceProxy repository:
 

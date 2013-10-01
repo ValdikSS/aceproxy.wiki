@@ -4,7 +4,7 @@ AceProxy can work with torrents, acelive files and Ace Stream CIDs (40-digit ID)
 ### CID
 Syntax:
 
-`/pid/YOUR_CID/FILE_INDEXES`\
+`/pid/YOUR_CID/FILE_INDEXES`
 
 FILE_INDEXES parameter is optional.
 

@@ -4,6 +4,8 @@
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Установка-и-настройка-(Windows)">Установка и настройка (Windows)</a>
 
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Использование">Использование</a>
+
+<a href="https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-плагин">Torrent-TV.ru плагин</a>
 ### In English
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Installation-and-configuration-(Linux)">Installation and configuration (Linux)</a>
 

@@ -12,3 +12,5 @@
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Installation-and-configuration-(Windows)">Installation and configuration (Windows)</a>
 
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Using-proxy">Using proxy</a>
+
+<a href="https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-plugin">Torrent-TV.ru plugin</a>

@@ -23,3 +23,5 @@ Example:
 `http://127.0.0.1:8000/torrent/http%3A%2F%2Fwww.nyaa.se%2F%3Fpage%3Ddownload%26tid%3D477288/5`
 
 Would run file №6 from http://www.nyaa.se/?page=download&tid=477288
+
+Statistics is handeled by stat plugin. Use `/stat/`

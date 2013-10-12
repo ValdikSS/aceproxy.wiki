@@ -24,4 +24,4 @@ Example:
 
 Would run file №6 from http://www.nyaa.se/?page=download&tid=477288
 
-Statistics is handeled by stat plugin. Use `/stat/`
+Statistics is handeled by stat plugin. Use `/stat`.

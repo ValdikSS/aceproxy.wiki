@@ -9,3 +9,11 @@ To get the playlist, use the following syntax:
 If your player doesn't support playlists without extension, use this:
 
 `http://127.0.0.1:8000/ttvplaylist/playlist.m3u`
+
+If your player requires playlist with `ts://`, use the following:
+
+`http://127.0.0.1:8000/ttvplaylist/ts`
+
+And for .m3u extension:
+
+`http://127.0.0.1:8000/ttvplaylist/ts/playlist.m3u`

@@ -7,7 +7,7 @@
 
 [Python 2](http://python.org/download/) (32-битный), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) и опционально [VLC](http://www.videolan.org/vlc/download-windows.html). Внимание! В VLC версии 2.1 для Windows есть баг, который не позволяет использовать эту версию. Используйте версию 2.0.8 или старше.
 
-Теперь скачайте репозиторий AceProxy:
+Теперь скачайте репозиторий CyberTVaceproxyMod:
 
 `git clone https://github.com/ValdikSS/aceproxy.git`, у вас появится папка "aceproxy"
 
@@ -24,6 +24,9 @@
 И рекомендуется установить:
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
+
+Для сервиса CyberTV нужно изменить `CyberTV_globalIP=` на свой IP или домен.
+В `md5pass` указать свой md5pass в сервисе CyberTV.
 ### Запуск
 Перед запуском прокси, вам необходимо предварительно запустить VLC с telnet-интерфейсом, если вы его используете. Ace Stream запустится автоматически.
 

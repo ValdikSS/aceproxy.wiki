@@ -25,8 +25,6 @@
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
 
-Для сервиса CyberTV нужно изменить `CyberTV_globalIP` на свой IP или домен.
-В `md5pass` указать свой md5pass в сервисе CyberTV.
 ### Запуск
 Перед запуском прокси, вам необходимо предварительно запустить VLC с telnet-интерфейсом, если вы его используете. Ace Stream запустится автоматически.
 

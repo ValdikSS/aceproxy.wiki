@@ -5,7 +5,7 @@
 
 **Скачайте и установите:**
 
-[Python 2](http://python.org/download/) (32-битный), [gevent](https://pypi.python.org/pypi/gevent#downloads), [greenlet](https://pypi.python.org/pypi/greenlet#downloads) и опционально [VLC](http://www.videolan.org/vlc/download-windows.html). Внимание! В VLC версии 2.1 для Windows есть баг, который не позволяет использовать эту версию. Используйте версию 2.0.8 или старше.
+[Python 2](http://python.org/download/) (32-битный), [gevent](http://www.lfd.uci.edu/~gohlke/pythonlibs/#gevent), [greenlet](http://www.lfd.uci.edu/~gohlke/pythonlibs/#greenlet) и опционально [VLC](http://www.videolan.org/vlc/download-windows.html). Внимание! В VLC версии 2.1 для Windows есть баг, который не позволяет использовать эту версию. Используйте версию 2.0.8 или старше.
 
 Теперь скачайте репозиторий AceProxy:
 

@@ -1,1 +1,0 @@
-Плагин для **Raketa-TV.com** использует схожую кодовую базу с плагином [Torrent-TV.ru](https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-плагин), так что вы можете использовать его синтаксис.

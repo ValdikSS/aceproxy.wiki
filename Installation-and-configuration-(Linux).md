@@ -33,7 +33,7 @@ Before you start the proxy, you should start Ace Stream and VLC with telnet-inte
 
 It is recommended to start VLC with this command:
 
-`vlc -I telnet --clock-jitter 0 --network-caching 500 --sout-mux-caching 500 --telnet-password admin`
+`vlc -I telnet --clock-jitter 0 --network-caching 1000 --sout-mux-caching 2000 --telnet-password admin`
 
 Then run proxy:
 

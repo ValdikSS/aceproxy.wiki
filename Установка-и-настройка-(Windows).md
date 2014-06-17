@@ -30,7 +30,7 @@
 
 Чтобы запустить VLC, вам необходимо либо создать ярлык с требуемыми параметрами запуска, либо запускать его из консоли (cmd). Запускать VLC рекомендуется следующей командой:
 
-`vlc.exe -I telnet --clock-jitter 0 --network-caching 1000 --sout-mux-caching 2000 --telnet-password admin`
+`vlc.exe -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
 
 Прокси запускается такой командой:
 

@@ -1,1 +1,0 @@
-Plugin for **YTV.su** shares the most part of codebase with [Torrent-TV.ru](https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-plugin) plugin, you can use it's syntax for YTV.su.

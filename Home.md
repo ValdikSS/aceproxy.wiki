@@ -7,7 +7,7 @@
 
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-плагин">Torrent-TV.ru плагин</a>
 
-<a href="https://github.com/ValdikSS/aceproxy/wiki/YTV.su-плагин">YTV.su плагин</a>
+<a href="https://github.com/ValdikSS/aceproxy/wiki/P2PProxy-плагин">P2PProxy плагин</a>
 ### In English
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Installation-and-configuration-(Linux)">Installation and configuration (Linux)</a>
 
@@ -17,4 +17,4 @@
 
 <a href="https://github.com/ValdikSS/aceproxy/wiki/Torrent-TV.ru-plugin">Torrent-TV.ru plugin</a>
 
-<a href="https://github.com/ValdikSS/aceproxy/wiki/YTV.su-plugin">YTV.su plugin</a>
+<a href="https://github.com/ValdikSS/aceproxy/wiki/P2PProxy-plugin">P2PProxy plugin</a>

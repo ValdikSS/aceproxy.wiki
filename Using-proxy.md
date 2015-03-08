@@ -1,6 +1,8 @@
 So you have installed AceProxy, what's next?
 
 AceProxy can work with torrents, acelive files and Ace Stream CIDs (40-digit ID).
+
+AceProxy supports plugins. Currently, there are plugins for torrent-tv.ru and torrent-telik.com. All plugins are stored in plugins folder.
 ### CID
 Syntax:
 

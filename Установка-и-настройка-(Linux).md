@@ -5,11 +5,11 @@
 
 Для **Debian и Ubuntu**:
 
-Без VLC: `sudo apt-get install python-gevent git`, С VLC: `sudo apt-get install python-gevent git vlc`
+Без VLC: `sudo apt-get install python-gevent python-psutil git`, С VLC: `sudo apt-get install python-gevent python2-psutil git vlc`
 
 Для **ArchLinux**:
 
-Без VLC: `sudo pacman -S python2-gevent git`, С VLC: `sudo pacman -S python2-gevent git vlc`
+Без VLC: `sudo pacman -S python2-gevent python2-psutil git`, С VLC: `sudo pacman -S python2-gevent python2-psutil git vlc`
 
 Теперь скачайте репозиторий AceProxy:
 
@@ -26,10 +26,18 @@
 И рекомендуется установить:
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
+
+Если вы сталкиваетесь с задержками в течение 20 секунд после начала воспроизведения, попробуйте задать параметр
+
+`videoseekback`
 ### Запуск
 Перед запуском прокси, вам необходимо предварительно запустить Ace Stream и VLC с telnet-интерфейсом, если вы его используете.
 
 Запускать VLC рекомендуется следующей командой:
+
+`vlc -I telnet --telnet-password admin`
+
+Если вы испытываете лаг, попробуйте следующую команду:
 
 `vlc -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
 

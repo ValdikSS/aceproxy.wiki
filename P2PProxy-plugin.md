@@ -1,25 +1,25 @@
 ### About plugin
-This plugin emulates (repeats) the behavior of [P2pProxy](http://mytalks.ru/index.php?topic=5196.0) and handles almost all of requests to it.
+This plugin emulates the behavior of [P2pProxy](http://mytalks.ru/index.php?topic=5196.0) and handles almost all of its requests.
 
-Plugin was developed for compatibility with software and widgets that can only work with **TS-Proxy\P2pProxy**.
-Some of them:
-- [official Torrent-TV widget for Smart-TV](http://mytalks.ru/index.php?topic=5609.0)
+Plugin was developed for compatibility with software and widgets that only work with **TS-Proxy\P2pProxy**.
+Some of them as follows:
+- [Official Torrent-TV widget for Smart-TV](http://mytalks.ru/index.php?topic=5609.0)
 - [Comfort TV++](http://tvext.ru/)
 - [xbmc-addon-p2pproxy](https://github.com/const586/xbmc-addon-p2pproxy)
 
 ### Setup
 
-For using plugin you need to have an account with VIP status on [Torrent-TV](http://torrent-tv.ru).
+To use the plugin you need an account with VIP status on [Torrent-TV](http://torrent-tv.ru).
 
-Write down information about your account (email and password) into plugin's configuration file **/plugins/config/p2pproxy.py**
+Put the account details (email and password) into plugin's configuration file **/plugins/config/p2pproxy.py**
 
-By default P2pProxy uses 8081 port. For using with software that hard coded proxy port please change the value of *httpport* in proxy configuration file **aceconfig.py** to the needed port. But be careful and change *vlcoutport* if needed so that **it doesn't** repeat *httpport* value!
+P2pProxy defaults to 8081 port. To use software with hardcoded proxy port please change the `httpport` value in aceproxy configuration file **aceconfig.py** to the needed port. Make sure to change `vlcoutport` to any other value, too!
 
-### Full list of supported commands:
+### Complete list of supported commands:
 
 - `http://127.0.0.1:8081/channels/` - channels playlist. By default it will give a playlist in XML format. Available parameters:
   - `type=m3u` - playlist in m3u format
-  - `group=` - playlist of concrete group. Groups: 1-child; 2-music; 3-films; 4-sport; 5-general; 6-educational; 7-news; 8-entertainment; 9-adult; 10-men's; 11-regional; 12-religious; all-all groups
+  - `group=` - playlist of a group. Groups: 1-child; 2-music; 3-films; 4-sport; 5-general; 6-educational; 7-news; 8-entertainment; 9-adult; 10-for men; 11-regional; 12-religious; all-all groups
   - `filter=all|channel|moderation|translation|favourite` - all|channel|moderation|translation|favourite playlist
 
 For example: `http://127.0.0.1:8081/channels/?filter=favourite&group=1&type=m3u`

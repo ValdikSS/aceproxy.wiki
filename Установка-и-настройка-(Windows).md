@@ -5,7 +5,7 @@
 
 **Скачайте и установите:**
 
-[Python 2](http://python.org/download/) (32-битный), [gevent](http://www.lfd.uci.edu/~gohlke/pythonlibs/#gevent), [greenlet](http://www.lfd.uci.edu/~gohlke/pythonlibs/#greenlet) и опционально [VLC](http://www.videolan.org/vlc/download-windows.html). Внимание! В VLC версии 2.1 для Windows есть баг, который не позволяет использовать эту версию. Используйте версию 2.0.8 или старше.
+[Python 2](http://python.org/download/) (32-битный), [gevent](http://www.lfd.uci.edu/~gohlke/pythonlibs/#gevent), [greenlet](http://www.lfd.uci.edu/~gohlke/pythonlibs/#greenlet), [psutil](https://pypi.python.org/pypi/psutil/) и опционально [VLC](http://www.videolan.org/vlc/download-windows.html). Внимание! В VLC версии 2.1 для Windows есть баг, который не позволяет использовать эту версию. Используйте версию 2.0.8 или старше.
 
 Теперь скачайте репозиторий AceProxy:
 
@@ -25,10 +25,15 @@
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
 
+Если вы сталкиваетесь с задержками в течение 20 секунд после начала воспроизведения, попробуйте задать параметр `videoseekback`
 ### Запуск
 Перед запуском прокси, вам необходимо предварительно запустить VLC с telnet-интерфейсом, если вы его используете. Ace Stream запустится автоматически.
 
 Чтобы запустить VLC, вам необходимо либо создать ярлык с требуемыми параметрами запуска, либо запускать его из консоли (cmd). Запускать VLC рекомендуется следующей командой:
+
+`vlc -I telnet --telnet-password admin`
+
+Если вы испытываете лаг, попробуйте следующую команду:
 
 `vlc.exe -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
 

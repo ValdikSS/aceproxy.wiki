@@ -7,7 +7,7 @@ Install these packages from your repository:
 
 **Download and install**:
 
-[Python 2](http://python.org/download/) (32-bit version), [gevent](http://www.lfd.uci.edu/~gohlke/pythonlibs/#gevent), [greenlet](http://www.lfd.uci.edu/~gohlke/pythonlibs/#greenlet) and [VLC](http://www.videolan.org/vlc/download-windows.html) (optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
+[Python 2](http://python.org/download/) (32-bit version), [gevent](http://www.lfd.uci.edu/~gohlke/pythonlibs/#gevent), [greenlet](http://www.lfd.uci.edu/~gohlke/pythonlibs/#greenlet), [psutil](https://pypi.python.org/pypi/psutil/) and [VLC](http://www.videolan.org/vlc/download-windows.html) (optional). VLC 2.1 has a bug on Windows, use VLC 2.0.8 or older.
 
 Now clone AceProxy repository:
 
@@ -26,12 +26,16 @@ All the settings are stored in **aceconfig.py** file. **By default, it is config
 It is recommended to set these too:
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
+
+If you're experiencing lags in 20 seconds after start, configure `videoseekback`
 ### Running proxy
 Before you start the proxy, you should start VLC with telnet-interface, if you use it. Ace Stream will start automatically.
 
 It is recommended to start VLC with this command:
 
-`vlc -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
+`vlc.exe -I telnet --telnet-password admin`
+
+`vlc.exe -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
 
 Then run proxy:
 

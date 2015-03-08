@@ -7,11 +7,11 @@ Install these packages from your repository:
 
 **Debian and Ubuntu**:
 
-Without VLC: `sudo apt-get install python-gevent git`, With VLC: `sudo apt-get install python-gevent git vlc`
+Without VLC: `sudo apt-get install python-gevent python-psutil git`, With VLC: `sudo apt-get install python-gevent python-psutil git vlc`
 
 **ArchLinux**:
 
-Without VLC: `sudo pacman -S python2-gevent git`, With VLC: `sudo pacman -S python2-gevent git vlc`
+Without VLC: `sudo pacman -S python2-gevent python2-psutil git`, With VLC: `sudo pacman -S python2-gevent python2-psutil git vlc`
 
 Now clone AceProxy repository:
 
@@ -28,10 +28,16 @@ All the settings are stored in **aceconfig.py** file. **By default, it is config
 It is recommended to set these too:
 
 `videodelay = 0` `videoobey = False` `videopausedelay = 0`
+
+If you're experiencing lags in 20 seconds after start, configure `videoseekback`
 ### Running proxy
 Before you start the proxy, you should start Ace Stream and VLC with telnet-interface, if you use it.
 
 It is recommended to start VLC with this command:
+
+`vlc -I telnet --telnet-password admin`
+
+If you're experiencing lags with this command, use:
 
 `vlc -I telnet --clock-jitter -1 --network-caching -1 --sout-mux-caching 2000 --telnet-password admin`
 
